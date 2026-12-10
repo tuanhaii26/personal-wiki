@@ -131,7 +131,6 @@ C:.
 │   │       HUqBHpcaQAAPcvl.jpg
 │   │       HUqBHpiaYAAt7n_.jpg
 │   │       HUqBHpwaUAAs9Vn.jpg
-│   │       Phùng Tuấn Hải 24800600261.docx
 │   │       Remind TV - 🔴 Đánh úp phát cho bất ngờ [7UB1T8nHwuE - 1536x864 - 19m45s].png
 │   │       rm (2).mp4
 │   │       rm.mp4
