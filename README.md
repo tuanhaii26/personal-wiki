@@ -47,6 +47,7 @@ pnputil /add-driver "D:\DriverBackup\*.inf" /subdirs /install /reboot
 - [SSMS](https://learn.microsoft.com/en-us/ssms/release-history) or [SSMS](https://learn.microsoft.com/en-us/ssms/install/install?view=sql-server-ver16) — Microslop SSMS links
 - [surrealra1n](https://github.com/pwnerblu/surrealra1n) — IOS Tethered downgrade tool for macOS/Linux
 - [WSA Next](https://github.com/wesmar/wsa-next) - Run discontinued Windows Subsystem for Android (kinda like emlators but better)
+- [Ventoy](https://github.com/ventoy/Ventoy) - Create bootable ISO
 
 ### Online Tools
 - [OpenMouse](https://control.openmouse.app/) — Open Mouse driver for all gaming mice
