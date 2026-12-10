@@ -45,6 +45,7 @@ pnputil /add-driver "D:\DriverBackup\*.inf" /subdirs /install /reboot
 - [IDuMa Reset](https://github.com/J2TEAM/idm-trial-reset) - Use IDuMa longer *(thanks J2team)*
 - [ElysiaJS](https://elysiajs.com/) — Elysia Backend TypeScript framework
 - [SSMS](https://learn.microsoft.com/en-us/ssms/release-history) or [SSMS](https://learn.microsoft.com/en-us/ssms/install/install?view=sql-server-ver16) — Microslop SSMS links
+- [SQL Express 22](https://learn.microsoft.com/en-us/answers/questions/5620889/where-can-i-download-sql-server-2022-express-for-o) - SQL 22 download
 - [surrealra1n](https://github.com/pwnerblu/surrealra1n) — IOS Tethered downgrade tool for macOS/Linux
 - [WSA Next](https://github.com/wesmar/wsa-next) - Run discontinued Windows Subsystem for Android (kinda like emlators but better)
 - [Ventoy](https://github.com/ventoy/Ventoy) - Create bootable ISO
