@@ -1,0 +1,12 @@
+pnputil /delete-driver oem48.inf /uninstall /force
+pnputil /delete-driver oem35.inf /uninstall /force
+pnputil /delete-driver oem49.inf /uninstall /force
+pnputil /delete-driver oem50.inf /uninstall /force
+pnputil /delete-driver oem56.inf /uninstall /force
+pnputil /delete-driver oem57.inf /uninstall /force
+pnputil /delete-driver oem58.inf /uninstall /force
+pnputil /delete-driver oem2.inf /uninstall /force
+pnputil /delete-driver oem19.inf /uninstall /force
+pnputil /delete-driver oem18.inf /uninstall /force
+pnputil /delete-driver oem0.inf /uninstall /force
+pnputil /scan-devices
