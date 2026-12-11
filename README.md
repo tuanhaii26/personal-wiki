@@ -34,22 +34,26 @@ pnputil /add-driver "D:\DriverBackup\*.inf" /subdirs /install /reboot
 
 - [Winutil config](<./Winutil/Apps Winutil.json>) select gear icon at top right -> Import then select .json
 
-### Software & Dev
+### Software 
 - [HyperLis](https://github.com/ZitTechLab/HyperLis) - A Software for IT Support
 - [MSI CrystalDewWorld](https://jp.msi.com/Landing/mihoshimei/nb#crystaldewworld) — Anime asf CrystalDisk
 - [SpotX](https://github.com/SpotX-Official/SpotX) — The green app for listening
 - [Vencord](https://github.com/Vendicated/Vencord) - The "cutest" Discord client mod
 - [Aegisub](https://aegisub.org/) - Creating and modifying subtitles
-- [Custom Resolution Utility](https://customresolutionutility.net) - Monitor resolution editor 
-- [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) — Unblock steam for Vietnamese users
-- [IDuMa Reset](https://github.com/J2TEAM/idm-trial-reset) - Use IDuMa longer *(thanks J2team)*
 - [ElysiaJS](https://elysiajs.com/) — Elysia Backend TypeScript framework
 - [SSMS](https://learn.microsoft.com/en-us/ssms/release-history) or [SSMS](https://learn.microsoft.com/en-us/ssms/install/install?view=sql-server-ver16) — Microslop SSMS links
 - [SQL Express 22](https://learn.microsoft.com/en-us/answers/questions/5620889/where-can-i-download-sql-server-2022-express-for-o) - SQL 22 download
+- [TB Adguard](https://files.rg-adguard.net/category) - Windows & Office download links
 - [surrealra1n](https://github.com/pwnerblu/surrealra1n) — IOS Tethered downgrade tool for macOS/Linux
 - [WSA Next](https://github.com/wesmar/wsa-next) - Run discontinued Windows Subsystem for Android (kinda like emlators but better)
-- [Ventoy](https://github.com/ventoy/Ventoy) - Create bootable ISO
+- [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager) - Free open-source download manager
 
+### Utilities
+- [Custom Resolution Utility](https://customresolutionutility.net) - Monitor resolution editor 
+- [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) — Unblock steam for Vietnamese users
+- [IDuMa Reset](https://github.com/J2TEAM/idm-trial-reset) - Use IDuMa longer *(thanks J2team)*
+- [Ventoy](https://github.com/ventoy/Ventoy) - Create bootable ISO
+- 
 ### Online Tools
 - [OpenMouse](https://control.openmouse.app/) — Open Mouse driver for all gaming mice
 - [SuperPaste](https://superpaste.app/) — Paste and download text or files quickly
