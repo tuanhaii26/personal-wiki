@@ -62,6 +62,8 @@ pnputil /add-driver "D:\DriverBackup\*.inf" /subdirs /install /reboot
 - [shots.so](https://shots.so/) - Create mockup for screenshots
 - [Audioalter](https://audioalter.com/) — Audioalter online audio toolkit
 - [MVSEP](https://mvsep.com/en/home?sep_type=48&add_opt1=9) — MVSEP Music & Voice Separation for free
+- [WKD](https://wkd.gg/) - Minecraft seed explorer and some other tools
+- [Web.dev](https://web.dev/) - Learn website development
 
 ### OBS, Video & Editing
 - [yt-chat-fetcher](https://github.com/AppleSang/yt-chat-fetcher) — OBS YT Chat Fetcher by AppleSang
